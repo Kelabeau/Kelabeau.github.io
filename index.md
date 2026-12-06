@@ -8,9 +8,7 @@
   <strong>Mom - Student - Lumberjack Days Committee Member</strong>
 
   <p align="center">
-    Anishinaabe Studies <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/17cfa9c1-2ca1-44c4-bdbc-4bddf73445d4" />
-
-
+    Anishinaabe Studies 
 
 ---
 ## About Me 
@@ -42,4 +40,7 @@ My name is Katie LaBeau. I am working towards an Associates in Anishinaabe Studi
 
 <p align="center">
 <em>"If you talk to the animals, they will talk with you and you will know eachother. If you do not talk to them, you will not know them, and what you do not know, you will fear. What one fears, one destroys" - Cheif Dan George, Tsleil-Waututh Nation</em>
+
+<p align="center">
+<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/17cfa9c1-2ca1-44c4-bdbc-4bddf73445d4" />
 
