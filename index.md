@@ -1,3 +1,4 @@
+<div style="background-color:#226B22; color:Forest Green; padding:20px;">
 <p align="center">
   <img src="img/kt" alt="Katie LaBeau" width="30%">
 </p>
