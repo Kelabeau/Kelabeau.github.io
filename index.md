@@ -31,7 +31,7 @@ My name is Katie LaBeau. I am working towards an Associates in Anishinaabe Studi
 ### Ojibwe Beadwork
 <img width="100" height="150" alt="IMG_4312" src="https://github.com/user-attachments/assets/a2f8874f-8f04-41c7-863c-d8270b609327" />
 
-<img width="100" height="150" alt="IMG_4132" src="https://github.com/user-attachments/assets/8d86fb96-68c5-4759-9b02-efe182328843" />
+<img width="150" height="150" alt="IMG_4132" src="https://github.com/user-attachments/assets/8d86fb96-68c5-4759-9b02-efe182328843" />
 
 
 
