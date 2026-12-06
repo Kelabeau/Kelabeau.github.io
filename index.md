@@ -2,7 +2,8 @@
 <p align="center">
   <img src="img/kt" alt="Katie LaBeau" width="30%">
 </p>
-<h1 align="center">Boozhoo, Katie indizhinikaaz, Gigoohn Indoodem </h1>
+<h1 align="center">Boozhoo, Katie indizhinikaaz, Gigoohn Indoodem <img width="40" height="30" alt="image" src="https://github.com/user-attachments/assets/8ee75fce-10ad-4dde-9b54-a2ba85bda0a5" />
+ </h1>
 <p align="center">
   <strong>Mom - Student - Lumberjack Days Committee Member</strong>
 
