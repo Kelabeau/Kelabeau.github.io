@@ -7,29 +7,40 @@
 <p align="center">
   <strong>Mom - Student - Lumberjack Days Committee Member</strong>
 
-  <p align="center">
-    Anishinaabe Studies 
+<p align="center">
+  Anishinaabe Studies 
+
 
 ---
 ## About Me 
 
 My name is Katie LaBeau. I am working towards an Associates in Anishinaabe Studies. I am actively involved in community events. In my spare time I spend time at home with my family and pets. I also enjoy reading, beadwork, and sewing.
 
-## Areas of Focus 
+
+## Areas of Focus
+
+
 ### Ojibwe Culture and Language
   Continually seeking knowledge 
 
 ### Ojibwe Art 
 <img width="100" height="100" alt="IMG_4309" src="https://github.com/user-attachments/assets/00473e26-e438-4dfc-bd0d-5a3ead070ce6" />
 
+
 <img width="130" height="100" alt="IMG_4308" src="https://github.com/user-attachments/assets/e6c5724f-adf1-4bae-bc4a-8bdaa4d9e238" />
+
 
 <img width="100" height="100" alt="IMG_4311" src="https://github.com/user-attachments/assets/32964d1f-b712-4866-b40f-92778260f59f" />
 
+
 <img width="100" height="100" alt="IMG_4310" src="https://github.com/user-attachments/assets/a2ea4036-1c73-46d4-b559-94d208a0529a" />
+
+
 
 ### Ojibwe Beadwork
 <img width="100" height="150" alt="IMG_4312" src="https://github.com/user-attachments/assets/a2f8874f-8f04-41c7-863c-d8270b609327" />
+
+
 
 <img width="150" height="150" alt="IMG_4132" src="https://github.com/user-attachments/assets/8d86fb96-68c5-4759-9b02-efe182328843" />
 
