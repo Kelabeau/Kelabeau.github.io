@@ -18,6 +18,19 @@ My name is Katie LaBeau. I am working towards an Associates in Anishinaabe Studi
 ## Areas of Focus 
 ### Ojibwe Culture and Language
   Continually seeking knowledge 
+### Ojibwe Art 
+<img width="20" height="20" alt="IMG_4309" src="https://github.com/user-attachments/assets/00473e26-e438-4dfc-bd0d-5a3ead070ce6" />
+<img width="30" height="20" alt="IMG_4308" src="https://github.com/user-attachments/assets/e6c5724f-adf1-4bae-bc4a-8bdaa4d9e238" />
+<img width="20" height="20" alt="IMG_4311" src="https://github.com/user-attachments/assets/32964d1f-b712-4866-b40f-92778260f59f" />
+<img width="20" height="30" alt="IMG_4310" src="https://github.com/user-attachments/assets/a2ea4036-1c73-46d4-b559-94d208a0529a" />
+### Ojibwe Beadwork
+<img width="20" height="30" alt="IMG_4312" src="https://github.com/user-attachments/assets/a2f8874f-8f04-41c7-863c-d8270b609327" />
+<img width="20" height="20" alt="IMG_4132" src="https://github.com/user-attachments/assets/8d86fb96-68c5-4759-9b02-efe182328843" />
+
+
+
+
+
 
 <p align="center">
 <em>"If you talk to the animals, they will talk with you and you will know eachother. If you do not talk to them, you will not know them, and what you do not know, you will fear. What one fears, one destroys" - Cheif Dan George, Tsleil-Waututh Nation</em>
