@@ -8,7 +8,7 @@
   <strong>Mom - Student - Lumberjack Days Committee Member</strong>
 
   <p align="center">
-    ###Anishinaabe Studies <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/17cfa9c1-2ca1-44c4-bdbc-4bddf73445d4" />
+    Anishinaabe Studies <img width="60" height="60" alt="image" src="https://github.com/user-attachments/assets/17cfa9c1-2ca1-44c4-bdbc-4bddf73445d4" />
 
 
 
