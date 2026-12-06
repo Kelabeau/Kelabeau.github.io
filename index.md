@@ -12,7 +12,9 @@
 
 
 ---
-## About Me 
+<p align="center">
+  ## About Me 
+  
 
 My name is Katie LaBeau. I am working towards an Associates in Anishinaabe Studies. I am actively involved in community events. In my spare time I spend time at home with my family and pets. I also enjoy reading, beadwork, and sewing.
 
