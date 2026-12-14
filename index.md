@@ -13,7 +13,7 @@
 
 ---
 <p align="center">
-  <strong> About Me 
+  <b> About Me </b>
   
 </p>
 
