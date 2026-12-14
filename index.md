@@ -26,6 +26,8 @@ My name is Katie LaBeau. I am working towards an Associates in Anishinaabe Studi
   Ojibwe Culture and Language
 </h2>
 <h3> Seven Grandfather teachings </h3> 
+<h4> Minwaadendamowin:Respect</h4>
+
 
 <h2 align=center>
   Ojibwe Art 
