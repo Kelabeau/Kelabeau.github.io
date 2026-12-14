@@ -13,7 +13,7 @@
 
 ---
 <p align="center">
-  <strong>About Me 
+  <strong> About Me 
   
 </p>
 
@@ -23,10 +23,15 @@ My name is Katie LaBeau. I am working towards an Associates in Anishinaabe Studi
  Areas of Focus
 </h1>
 
-### Ojibwe Culture and Language
+<h2 align=center>
+  Ojibwe Culture and Language
+</h2>
   Continually seeking knowledge 
 
-### Ojibwe Art 
+<h2 align=center>
+  Ojibwe Art 
+</h2>
+
 <img width="100" height="100" alt="IMG_4309" src="https://github.com/user-attachments/assets/00473e26-e438-4dfc-bd0d-5a3ead070ce6" />
 
 
