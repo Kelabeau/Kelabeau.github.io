@@ -26,7 +26,13 @@ My name is Katie LaBeau. I am working towards an Associates in Anishinaabe Studi
   Ojibwe Culture and Language
 </h2>
 <h3> Seven Grandfather teachings </h3> 
-<h4> Minwaadendamowin:Respect</h4>
+<h4> 1.Minaaji'idiwin: Respect </h4>
+<h4> 2.Zaagi'idiwin: Love </h4>
+<h4> 3.Debwewin: Truth </h4>
+<h4> 4.Zoongide'ewin: Bravery </h4>
+<h4> 5.Nibwaakaawin: Wisdom </h4>
+<h4> 6.Dabasendiziwin: Humility </h4>
+<h4> 7.Gwayakwaadiziwin: Honesty</h4>
 
 
 <h2 align=center>
